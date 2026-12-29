@@ -13,7 +13,8 @@ export type UserProps = {
     email?: string;
     countryID?: string;
     profileLink: {
-        onClick: () => void
+        href?: string;
+        onClick?: () => void;
     };
     avatar?: string;
     permissions? : string[];

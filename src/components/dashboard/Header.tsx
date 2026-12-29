@@ -189,7 +189,13 @@ export default function Header({
                   </div>
                 </li>
                 <li className="user-footer">
-                  <button type="button" onClick={user.profileLink.onClick} className="btn btn-outline-secondary">{t.user.user}</button>
+                  <a
+                    href={user.profileLink.href ?? '/dashboard/profile'}
+                    onClick={user.profileLink.onClick}
+                    className="btn btn-outline-secondary"
+                  >
+                    {t.user.user}
+                  </a>
                   <button
                     type="button"
                     onClick={() => onLogout()}
